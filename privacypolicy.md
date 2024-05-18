@@ -13,7 +13,7 @@ AVStudio uses an internal web browser (Edge) for displaying websites and applica
 AVStudio uses the Zoom Windows Sdk. We have no control how/which data is stored by Zoom.
 
 ### Changes To This Privacy Policy
-This Privacy Policy is effective as of April 2004 and will remain in effect except with respect to any changes in its provisions in the future, which will be in effect immediately after being posted on this page.
+This Privacy Policy is effective as of April 2024 and will remain in effect except with respect to any changes in its provisions in the future, which will be in effect immediately after being posted on this page.
 
 We reserve the right to update or change our Privacy Policy at any time and you should check this Privacy Policy periodically. 
 
